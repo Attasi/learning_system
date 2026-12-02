@@ -1,0 +1,7 @@
+PyQt5>=5.15
+# необязательные библиотеки для направлений развития (extensions)
+pyttsx3
+SpeechRecognition
+gTTS
+pytest
+pytest-qt
